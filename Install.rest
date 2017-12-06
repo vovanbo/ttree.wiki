@@ -1,6 +1,3 @@
-Install
-=======
-
 The rapidest way to install `ttree` is using the package management tools like
 ``pip`` with command:
 
